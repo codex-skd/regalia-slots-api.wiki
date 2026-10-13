@@ -44,3 +44,7 @@ Issues: <https://github.com/codex-skd/regalia-slots-api/issues>
 - [Curios Compatibility](Curios-Compatibility) — the interop layer, and its limits.
 - [For Developers](For-Developers) — depending on it, and the API surface.
 - [Credits and License](Credits-and-License) — **this one matters here**: it is a fork, and that has obligations.
+
+---
+
+Regalia Slots API is by Stalking Dragons, licensed LGPL-3.0-or-later. It is a fork of Curios API by TheIllusiveC4, who retains full credit for the original design and implementation. Not affiliated with or endorsed by them. See Credits and License.
