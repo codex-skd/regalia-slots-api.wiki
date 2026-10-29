@@ -14,7 +14,7 @@ Issues: <https://github.com/codex-skd/regalia-slots-api/issues>
 | Minecraft | Loader | Version | Java |
 | --- | --- | --- | --- |
 | 1.21.1 | NeoForge 21.1.259 | 1.0.3 | 21 |
-| 26.2 | NeoForge 26.2.0.57 | 1.1.4 | 21 |
+| 26.2 | NeoForge 26.2.0.57 | 1.1.5 | 25 |
 
 ## At a glance
 

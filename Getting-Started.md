@@ -1,6 +1,6 @@
 # Getting Started
 
-> Applies to Regalia Slots API 1.0.2 for Minecraft 1.21.1, and to 1.1.4 for 26.2.
+> Applies to Regalia Slots API 1.0.3 for Minecraft 1.21.1, and to 1.1.5 for 26.2.
 
 ## Requirements
 
@@ -8,10 +8,10 @@
 | --- | --- |
 | Minecraft | 1.21.1 (NeoForge) · 26.2 (NeoForge) |
 | Loader | **NeoForge only** |
-| Java | 21 |
+| Java | 21 (Minecraft 1.21.1) / 25 (Minecraft 26.2) |
 | **Required mods** | **none** |
 
-There is no Fabric build. NeoForge 21.1.249 or 26.2.0.57 or newer, depending on your branch.
+There is no Fabric build. NeoForge 21.1.259 or 26.2.0.57 or newer, depending on your branch.
 
 ## Install it
 
