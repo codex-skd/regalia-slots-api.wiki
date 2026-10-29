@@ -56,10 +56,13 @@ than destroying it. A marker prevents it running again on later logins.
 
 The layer gets a mod *recognised* and its slot read and written. It does not get everything.
 
-**Per-item custom behaviour is not bridged.** Curios' `ICurioItem` / `ICurio` interfaces carry around
-twenty methods of per-item behaviour — custom sounds, glow, tooltips. None of that is bridged, so an
-item registered through the compatibility path gets **default behaviour**. This is the largest gap
-and it is the one you are most likely to notice.
+**Per-item custom behaviour depends on the version.** Curios' `ICurioItem` / `ICurio` interfaces carry around
+twenty methods of per-item behaviour — custom sounds, glow, tooltips, drops, sync data. On the **26.x** builds the
+compatibility layer adapts these to Regalia's own interfaces, both for items registered through the Curios API and
+for items exposing the `curios:item` capability. On the **1.21.1** build this bridge is incomplete: an item
+registered through the Curios API may not get its custom behaviour (and may be rejected), so you can expect
+default behaviour there. This is tracked as a known issue for 1.21.1; the 26.x bridge has not been exercised
+against many third-party mods yet.
 
 **Curios' own datapack codecs are stubs.** `ISlotType`, `ISlotData` and `IEntitiesData` do not read
 from datapacks. Regalia remains the single source of truth for slot types, so a datapack written for
