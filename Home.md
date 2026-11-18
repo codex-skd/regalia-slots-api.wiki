@@ -14,6 +14,9 @@ Issues: <https://github.com/codex-skd/regalia-slots-api/issues>
 | Minecraft | Loader | Version | Java |
 | --- | --- | --- | --- |
 | 1.21.1 | NeoForge 21.1.259 | 1.0.3 | 21 |
+| 1.21.1 | Fabric Loader 0.19.5 | 1.0.5 | 21 |
+| 1.21.1 | Forge 52.1.16 | 1.0.5 | 21 |
+| 26.1.2 | Forge 64.1.4 | 1.1.5 | 25 |
 | 26.2 | NeoForge 26.2.0.57 | 1.1.5 | 25 |
 
 ## At a glance
@@ -44,7 +47,3 @@ Issues: <https://github.com/codex-skd/regalia-slots-api/issues>
 - [Curios Compatibility](Curios-Compatibility) — the interop layer, and its limits.
 - [For Developers](For-Developers) — depending on it, and the API surface.
 - [Credits and License](Credits-and-License) — **this one matters here**: it is a fork, and that has obligations.
-
----
-
-Regalia Slots API is by Stalking Dragons, licensed LGPL-3.0-or-later. It is a fork of Curios API by TheIllusiveC4, who retains full credit for the original design and implementation. Not affiliated with or endorsed by them. See Credits and License.
