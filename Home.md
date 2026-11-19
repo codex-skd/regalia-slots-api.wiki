@@ -16,7 +16,7 @@ Issues: <https://github.com/codex-skd/regalia-slots-api/issues>
 | 1.21.1 | NeoForge 21.1.259 | 1.0.3 | 21 |
 | 1.21.1 | Fabric Loader 0.19.5 | 1.0.5 | 21 |
 | 1.21.1 | Forge 52.1.16 | 1.0.5 | 21 |
-| 26.1.2 | Forge 64.1.4 | 1.1.5 | 25 |
+| 26.1.2 | Forge 64.1.4 | 1.1.6 | 25 |
 | 26.1.2 | Fabric Loader 0.19.5 | 1.0.0 | 25 |
 | 26.2 | NeoForge 26.2.0.57 | 1.1.5 | 25 |
 | 26.2 | Fabric Loader 0.19.5 | 1.0.0 | 25 |
