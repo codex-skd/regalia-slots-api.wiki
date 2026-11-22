@@ -13,21 +13,25 @@ Issues: <https://github.com/codex-skd/regalia-slots-api/issues>
 
 | Minecraft | Loader | Version | Java |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.259 | 1.0.3 | 21 |
-| 1.21.1 | Fabric Loader 0.19.5 | 1.0.5 | 21 |
-| 1.21.1 | Forge 52.1.16 | 1.0.5 | 21 |
-| 26.1.2 | Forge 64.1.4 | 1.1.6 | 25 |
-| 26.1.2 | Fabric Loader 0.19.5 | 1.0.0 | 25 |
-| 26.2 | NeoForge 26.2.0.57 | 1.1.5 | 25 |
-| 26.2 | Fabric Loader 0.19.5 | 1.0.0 | 25 |
-| 26.3 | Fabric Loader 0.19.5 | 1.0.0 | 25 |
+| 1.21.1 | NeoForge 21.1.259 | 1.0.7 | 21 |
+| 1.21.1 | Forge 52.1.16 | 1.0.7 | 21 |
+| 1.21.1 | Fabric Loader 0.19.5 | 1.0.6 | 21 |
+| 26.1.2 | NeoForge 26.1.2.122 | 0.0.0-beta.2 | 25 |
+| 26.1.2 | Forge 64.1.4 | 1.1.7 | 25 |
+| 26.1.2 | Fabric Loader 0.19.5 | 1.0.1 | 25 |
+| 26.2 | NeoForge 26.2.0.57 | 1.1.8 | 25 |
+| 26.2 | Forge 65.1.4 | 1.0.1 | 25 |
+| 26.2 | Fabric Loader 0.19.5 | 1.0.1 | 25 |
+| 26.3 | NeoForge 26.3.0.77 | 0.0.0-beta.6 | 25 |
+| 26.3 | Forge 66.0.11 | 1.0.1 | 25 |
+| 26.3 | Fabric Loader 0.19.5 | 1.0.1 | 25 |
 
 ## At a glance
 
 | | |
 | --- | --- |
 | Slots granted by default | **11** |
-| Languages | **17** |
+| Languages | **18** |
 | GUI | one, from your inventory |
 | Required mods | **none** |
 | Content added | example items in Creative only |

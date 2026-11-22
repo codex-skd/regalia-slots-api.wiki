@@ -1,6 +1,6 @@
 # Slots
 
-> Applies to Regalia Slots API 1.0.3 for Minecraft 1.21.1, and to 1.1.5 for 26.2.
+> Applies to Regalia Slots API 1.0.7 for Minecraft 1.21.1, and to 1.1.8 for 26.2.
 
 ## The 11 defaults
 
